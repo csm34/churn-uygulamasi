@@ -1,0 +1,14 @@
+# Akademik sunum teması. Koyu tema için themes/koyu.toml dosyasının içeriğini buraya kopyalayın.
+[theme]
+base = "light"
+primaryColor = "#24569C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+textColor = "#1F2937"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 500   # MB; amazon-purchases.csv 313 MB
+enableXsrfProtection = false   # uygulama başka bir sayfanın içinde gösterilince dosya yükleme çalışsın
