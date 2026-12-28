@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+primaryColor = "#22D3EE"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151B2E"
+textColor = "#E5E7EB"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 500   # MB; amazon-purchases.csv 313 MB
